@@ -12,6 +12,5 @@ Sommersemester 2017
 - Friedrich Maximilian Müller 
 - Gerrit Hinderland 
 - Cedric Laier
-- Guni
 - Yuriy Marchenko
 
