@@ -1,1 +1,8 @@
-Welcome to the XMl Schiffe-Quiz wiki!
+Willkommen zum XMl Schiffe-Quiz Wiki!
+
+## Abstract 
+Motivation des Projektes war es im Rahmen des Moduls XML-Technologien des Instituts für Informatik der Freien Universität-Berlin eine Web-Anwendung zu implementieren. Voraussetzung für das Projekt war die Verwendung der Auszeichnungssprache XML und einer Reihe von für den Umgang mit XML-Dateien üblichen Technologien. Genauer war die Verwendung von Linked Data Endpoints für die Gewinnung von Daten, XML-Schema und XSLT für die Verarbeitung von Daten, XQuery und SOAP oder REST für den Zugriff auf und die Kommunikation von Daten, und RDFa oder Microformats für das einbetten von Metadaten in die Web-Seite spezifiziert.
+Als Dreh- und Angelpunkt wurde uns dafür von der Stiftung Historische Museen Hamburg ein zu einer Schiffsgemälde-Ausstellung zugehöriger Satz an Daten bereitgestellt, welcher zu jedem Gemälde u.a. Informationen wie Künstlernamen, Erstellungszeitraum oder verwendetes Material enthielt.
+Wir haben uns für die Erstellung eines Quizzes entschieden, da somit durch eine Frage-und-Antwort-Sequenz die Grundlage für den Bedarf an Heranziehen und Aufarbeiten von Daten zum Erstellen von richtigen sowie auch falschen Antworten gegeben war.
+Unsere Aufgabe lag somit darin unter Berücksichtigung der spezifizierten Technologien über der Menge der Schiffsgemälde ein Quiz zu implementieren und dabei Erfahrungen im Umgang mit XML-Technologien und dem zur Verfügung gestellten Datensatz zu sammeln.
+Als Dank für die Zurverfügungstellung des Datensatzes war es mitunter unsere Intention Informationen über den Datensatz, und unseren Umgang damit, festzuhalten.
